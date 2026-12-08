@@ -2,8 +2,8 @@
 #include <WiFi.h>
 #include <WiFiClient.h>
 
-const char* WIFI_SSID = "Galaxy S23 FE EA6B";
-const char* WIFI_PASSWORD = "ykje79jk72vchbp";
+const char* WIFI_SSID = "";
+const char* WIFI_PASSWORD = "";
 
 // IMPORTANT: Replace this IP with your server's actual local IP address
 IPAddress SERVER_IP(10,0,0,8);
